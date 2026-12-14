@@ -1,0 +1,19 @@
+{
+  "name": "upgrade-self-improvement",
+  "version": "2.0.0",
+  "private": true,
+  "description": "UPGRADE mobile-first self-improvement PWA and Android wrapper",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:build": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/status-bar": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
